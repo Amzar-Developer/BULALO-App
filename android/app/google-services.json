@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "246542067942",
+    "project_id": "bulalo-bf222",
+    "storage_bucket": "bulalo-bf222.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:246542067942:android:5b80d35af2787913237327",
+        "android_client_info": {
+          "package_name": "com.example.bulbalo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "246542067942-v267dnhfddccp2ehbmr6j28m642kc6l5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmffEmlbc0p3RyFKHLeOrtZa8SiIFea_8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "246542067942-v267dnhfddccp2ehbmr6j28m642kc6l5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
